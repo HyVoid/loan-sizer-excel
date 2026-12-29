@@ -19,9 +19,9 @@
 
 **RTL Loan Sizer & Pricer** is a macro-free Excel **residential transitional loan (RTL) calculator** for **fix-and-flip, bridge, light/heavy rehab, and ground-up construction loans**. Built for hard money and private lenders, loan originators, processors, underwriters, and active house flippers, it turns property values, rehab budgets, and borrower profiles into structured leverage checks (**LTV, LTC, LTARV**, plus **LTP** in the Pro Edition), **buy-rate and minimum-spread verification**, **net funding, cash-to-close, and liquidity-gap calculations**, and a print-ready **one-page indicative term sheet**—without a loan origination system subscription.
 
-**Try the workflow:** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/) — Explore a representative RTL sizing check in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full analysis capabilities, custom grids, printable term sheet, or edition-specific underwriting rules of the Excel workbooks.
+**Try the workflow:** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/). Explore a representative RTL sizing check in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full analysis capabilities, custom grids, printable term sheet, or edition-specific underwriting rules of the Excel workbooks.
 
-**Use the Excel workbench:** [Compare Free Core and Pro Edition below](#browser-trial-vs-free-core-vs-pro-edition-at-a-glance) — Download the **Free Core** workbook directly from this repository, or choose the **Pro Edition** (one-time purchase, 30-day money-back guarantee) for full underwriting-style eligibility screening and controlled originator distribution.
+**Use the Excel workbench:** [Compare Free Core and Pro Edition below](#browser-trial-vs-free-core-vs-pro-edition-at-a-glance). Download the **Free Core** workbook directly from this repository, or choose the **Pro Edition** (one-time purchase, 30-day money-back guarantee) for full underwriting-style eligibility screening and controlled originator distribution.
 
 ---
 
@@ -53,7 +53,7 @@ Both Excel editions follow the same core workflow: **deal inputs -> program rule
 | **Free Core Edition** | `loan-sizer-excel_Free_Core_v2.0.xlsx` | [Download from this repository](free/loan-sizer-excel_Free_Core_v2.0.xlsx) *(use the download button on the file page)* | Free (Apache License 2.0) |
 | **Pro Edition** | Internal Master workbook, Originator Version workbook, Sample Scenario Pack | [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-transitional-loan) | One-time purchase, no subscription; **30-day money-back guarantee** |
 
-> **Want to preview the logic first?** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/) — Free interactive walkthrough of a representative sizing check. *(Delivery/preview channel only—not an Excel edition and not a replacement for the Excel workbooks.)*
+> **Want to preview the logic first?** [Open the Browser Trial Experience](https://hyvoid.github.io/loan-sizer-excel/). Free interactive walkthrough of a representative sizing check. *(Delivery/preview channel only—not an Excel edition and not a replacement for the Excel workbooks.)*
 >
 > **Seed Parameters Notice:** All parameter values shipped in either edition (leverage caps, buy-rate grids, spreads, fees) are **illustrative seed values**. Replace them with your own lending guidelines before relying on any output.
 
@@ -295,12 +295,13 @@ _Privacy reminder: Share anonymized or sample data only. Never post real borrowe
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README_About&utm_content=residential-transitional-loan)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook (Free Core & Pro Edition):** [View RTL Loan Sizer & Pricer in the Workshop](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README_About&utm_content=residential-transitional-loan)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -318,14 +319,19 @@ The **Pro Edition workbooks** are not part of this repository. They are distribu
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View RTL Loan Sizer & Pricer in the Workshop](https://www.theseusworkshop.com/l/okqdlp?utm_source=github&utm_medium=GitHub%20README_About&utm_content=residential-transitional-loan) to compare Free Core and Pro editions, inspect workbook previews, and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your deal sizing and quoting clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
